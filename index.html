@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>Gerenciador de Despesas</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>💰 Gerenciador de Despesas</h1>
+
+      <p>Controle seus gastos de forma simples</p>
+    </header>
+
+    <div class="container">
+      <div class="card form-card">
+        <h2>Adicionar Despesa</h2>
+
+        <div class="form">
+          <input type="number" id="valor" placeholder="Valor" />
+
+          <select id="categoria">
+            <option>Alimentação</option>
+            <option>Transporte</option>
+            <option>Lazer</option>
+            <option>Contas</option>
+            <option>Outros</option>
+          </select>
+
+          <input type="date" id="data" />
+
+          <button onclick="adicionarDespesa()">Adicionar</button>
+        </div>
+      </div>
+
+      <div class="card resumo-card">
+        <h2>Total gasto</h2>
+
+        <p id="total">R$ 0</p>
+      </div>
+
+      <div class="card lista-card">
+        <h2>Histórico de Despesas</h2>
+
+        <ul id="lista"></ul>
+      </div>
+
+      <div class="card grafico-card">
+        <h2>Gastos por categoria</h2>
+
+        <div class="grafico-container">
+          <canvas id="grafico"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
